@@ -1,0 +1,16 @@
+ Low level Design: It is a simple study of writing extensible and maintainable code.
+
+ To take care of extensiblity and maintainability we have SOLID principles
+
+ SOLID principles:
+    1) The foundational pillars of any design that ever exits in the universe
+
+Examples:-
+
+SOLID Principles with E-Commerce Examples
+1) Single Responsibility Principle(SRP):-
+    A class should have only one reason to change, meaning it should have only one job or Responsibility
+2) Open Close princple
+    Open for extension but closed for modification.
+3) Liskov Substitution Principle
+4) 
